@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL"
+                  xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+                  xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+                  xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+                  xmlns:camunda="http://camunda.org/schema/1.0/bpmn"
+                  id="Defs_Checkout" targetNamespace="http://example.com/bpmn">
+  <bpmn:message id="Msg_PaymentStatus" name="payment.status"/>
+  <bpmn:process id="checkout_process" name="Checkout Process" isExecutable="true">
+    <bpmn:startEvent id="Start" name="Checkout start"/>
+    <bpmn:serviceTask id="CartValidate" name="Validate Cart" camunda:type="external" camunda:topic="cart.validate"/>
+    <bpmn:serviceTask id="PricingCompute" name="Compute Pricing" camunda:type="external" camunda:topic="pricing.compute"/>
+    <bpmn:serviceTask id="InventoryReserve" name="Reserve Inventory" camunda:type="external" camunda:topic="inventory.reserve"/>
+    <bpmn:serviceTask id="PaymentIntent" name="Create Payment Intent" camunda:type="external" camunda:topic="payment.intent.create"/>
+    <bpmn:receiveTask id="AwaitPayment" name="Await Payment Status" messageRef="Msg_PaymentStatus"/>
+    <bpmn:boundaryEvent id="Timeout" name="15m timeout" attachedToRef="AwaitPayment" cancelActivity="true">
+      <bpmn:timerEventDefinition>
+        <bpmn:timeDuration>PT15M</bpmn:timeDuration>
+      </bpmn:timerEventDefinition>
+    </bpmn:boundaryEvent>
+    <bpmn:exclusiveGateway id="Gateway_Result" name="Payment result?"/>
+    <bpmn:serviceTask id="OrderCreate" name="Create Order" camunda:type="external" camunda:topic="order.create"/>
+    <bpmn:serviceTask id="ShippingArrange" name="Arrange Shipping" camunda:type="external" camunda:topic="shipping.arrange"/>
+    <bpmn:serviceTask id="NotifySuccess" name="Notify Success" camunda:type="external" camunda:topic="notify.success"/>
+    <bpmn:endEvent id="EndSuccess" name="End Success"/>
+    <bpmn:serviceTask id="InventoryRelease" name="Release Inventory" camunda:type="external" camunda:topic="inventory.release"/>
+    <bpmn:serviceTask id="NotifyFailure" name="Notify Failure" camunda:type="external" camunda:topic="notify.failure"/>
+    <bpmn:endEvent id="EndFail" name="End Failure"/>
+    <bpmn:sequenceFlow id="f1" sourceRef="Start" targetRef="CartValidate"/>
+    <bpmn:sequenceFlow id="f2" sourceRef="CartValidate" targetRef="PricingCompute"/>
+    <bpmn:sequenceFlow id="f3" sourceRef="PricingCompute" targetRef="InventoryReserve"/>
+    <bpmn:sequenceFlow id="f4" sourceRef="InventoryReserve" targetRef="PaymentIntent"/>
+    <bpmn:sequenceFlow id="f5" sourceRef="PaymentIntent" targetRef="AwaitPayment"/>
+    <bpmn:sequenceFlow id="f6" sourceRef="AwaitPayment" targetRef="Gateway_Result"/>
+    <bpmn:sequenceFlow id="f7" sourceRef="Gateway_Result" targetRef="OrderCreate">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression"><![CDATA[${paymentStatus == 'SUCCESS'}]]></bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="f8" sourceRef="Gateway_Result" targetRef="InventoryRelease">
+      <bpmn:conditionExpression xsi:type="bpmn:tFormalExpression"><![CDATA[${paymentStatus != 'SUCCESS'}]]></bpmn:conditionExpression>
+    </bpmn:sequenceFlow>
+    <bpmn:sequenceFlow id="f9"  sourceRef="OrderCreate" targetRef="ShippingArrange"/>
+    <bpmn:sequenceFlow id="f10" sourceRef="ShippingArrange" targetRef="NotifySuccess"/>
+    <bpmn:sequenceFlow id="f11" sourceRef="NotifySuccess" targetRef="EndSuccess"/>
+    <bpmn:sequenceFlow id="f12" sourceRef="Timeout" targetRef="InventoryRelease"/>
+    <bpmn:sequenceFlow id="f13" sourceRef="InventoryRelease" targetRef="NotifyFailure"/>
+    <bpmn:sequenceFlow id="f14" sourceRef="NotifyFailure" targetRef="EndFail"/>
+  </bpmn:process>
+</bpmn:definitions>

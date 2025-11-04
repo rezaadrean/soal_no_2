@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.example.checkout.CheckoutProcessTest" time="0.101" tests="3" errors="3" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\checkout-bpmn-camunda7\target\test-classes;D:\checkout-bpmn-camunda7\target\classes;C:\Users\rezaa\.m2\repository\org\camunda\bpm\camunda-engine\7.21.0\camunda-engine-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\model\camunda-bpmn-model\7.21.0\camunda-bpmn-model-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\model\camunda-xml-model\7.21.0\camunda-xml-model-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\model\camunda-cmmn-model\7.21.0\camunda-cmmn-model-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\juel\camunda-juel\7.21.0\camunda-juel-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\dmn\camunda-engine-dmn\7.21.0\camunda-engine-dmn-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\commons\camunda-commons-utils\1.13.0\camunda-commons-utils-1.13.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\model\camunda-dmn-model\7.21.0\camunda-dmn-model-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\dmn\camunda-engine-feel-api\7.21.0\camunda-engine-feel-api-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\dmn\camunda-engine-feel-juel\7.21.0\camunda-engine-feel-juel-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\dmn\camunda-engine-feel-scala\7.21.0\camunda-engine-feel-scala-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\feel\feel-engine\1.17.5\feel-engine-1.17.5-scala-shaded.jar;C:\Users\rezaa\.m2\repository\org\camunda\commons\camunda-commons-logging\1.13.0\camunda-commons-logging-1.13.0.jar;C:\Users\rezaa\.m2\repository\org\slf4j\slf4j-api\1.7.26\slf4j-api-1.7.26.jar;C:\Users\rezaa\.m2\repository\org\camunda\commons\camunda-commons-typed-values\7.21.0\camunda-commons-typed-values-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\mybatis\mybatis\3.5.15\mybatis-3.5.15.jar;C:\Users\rezaa\.m2\repository\org\springframework\spring-beans\5.3.27\spring-beans-5.3.27.jar;C:\Users\rezaa\.m2\repository\org\springframework\spring-core\5.3.27\spring-core-5.3.27.jar;C:\Users\rezaa\.m2\repository\org\springframework\spring-jcl\5.3.27\spring-jcl-5.3.27.jar;C:\Users\rezaa\.m2\repository\joda-time\joda-time\2.12.5\joda-time-2.12.5.jar;C:\Users\rezaa\.m2\repository\org\camunda\connect\camunda-connect-core\1.6.0\camunda-connect-core-1.6.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\connect\camunda-connect-connectors-all\1.6.0\camunda-connect-connectors-all-1.6.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\assert\camunda-bpm-assert\15.0.0\camunda-bpm-assert-15.0.0.jar;C:\Users\rezaa\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\rezaa\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\rezaa\.m2\repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;C:\Users\rezaa\.m2\repository\net\bytebuddy\byte-buddy\1.12.21\byte-buddy-1.12.21.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Jakarta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="ID"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\rezaa\AppData\Local\Temp\surefire7562763228434340257\surefirebooter-20251104091303047_3.jar C:\Users\rezaa\AppData\Local\Temp\surefire7562763228434340257 2025-11-04T09-13-02_944-jvmRun1 surefire-20251104091303047_1tmp surefire_0-20251104091303047_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\checkout-bpmn-camunda7\target\test-classes;D:\checkout-bpmn-camunda7\target\classes;C:\Users\rezaa\.m2\repository\org\camunda\bpm\camunda-engine\7.21.0\camunda-engine-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\model\camunda-bpmn-model\7.21.0\camunda-bpmn-model-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\model\camunda-xml-model\7.21.0\camunda-xml-model-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\model\camunda-cmmn-model\7.21.0\camunda-cmmn-model-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\juel\camunda-juel\7.21.0\camunda-juel-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\dmn\camunda-engine-dmn\7.21.0\camunda-engine-dmn-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\commons\camunda-commons-utils\1.13.0\camunda-commons-utils-1.13.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\model\camunda-dmn-model\7.21.0\camunda-dmn-model-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\dmn\camunda-engine-feel-api\7.21.0\camunda-engine-feel-api-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\dmn\camunda-engine-feel-juel\7.21.0\camunda-engine-feel-juel-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\dmn\camunda-engine-feel-scala\7.21.0\camunda-engine-feel-scala-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\feel\feel-engine\1.17.5\feel-engine-1.17.5-scala-shaded.jar;C:\Users\rezaa\.m2\repository\org\camunda\commons\camunda-commons-logging\1.13.0\camunda-commons-logging-1.13.0.jar;C:\Users\rezaa\.m2\repository\org\slf4j\slf4j-api\1.7.26\slf4j-api-1.7.26.jar;C:\Users\rezaa\.m2\repository\org\camunda\commons\camunda-commons-typed-values\7.21.0\camunda-commons-typed-values-7.21.0.jar;C:\Users\rezaa\.m2\repository\org\mybatis\mybatis\3.5.15\mybatis-3.5.15.jar;C:\Users\rezaa\.m2\repository\org\springframework\spring-beans\5.3.27\spring-beans-5.3.27.jar;C:\Users\rezaa\.m2\repository\org\springframework\spring-core\5.3.27\spring-core-5.3.27.jar;C:\Users\rezaa\.m2\repository\org\springframework\spring-jcl\5.3.27\spring-jcl-5.3.27.jar;C:\Users\rezaa\.m2\repository\joda-time\joda-time\2.12.5\joda-time-2.12.5.jar;C:\Users\rezaa\.m2\repository\org\camunda\connect\camunda-connect-core\1.6.0\camunda-connect-core-1.6.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\connect\camunda-connect-connectors-all\1.6.0\camunda-connect-connectors-all-1.6.0.jar;C:\Users\rezaa\.m2\repository\org\camunda\bpm\assert\camunda-bpm-assert\15.0.0\camunda-bpm-assert-15.0.0.jar;C:\Users\rezaa\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\rezaa\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\rezaa\.m2\repository\org\assertj\assertj-core\3.24.2\assertj-core-3.24.2.jar;C:\Users\rezaa\.m2\repository\net\bytebuddy\byte-buddy\1.12.21\byte-buddy-1.12.21.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\rezaa"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-01-17"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\checkout-bpmn-camunda7"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\rezaa\AppData\Local\Temp\surefire7562763228434340257\surefirebooter-20251104091303047_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.6+9-LTS-190"/>
+    <property name="user.name" value="rezaa"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\rezaa\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\rezaa\AppData\Local\Temp\"/>
+    <property name="idea.version" value="2022.3.2"/>
+    <property name="java.version" value="17.0.6"/>
+    <property name="user.dir" value="D:\checkout-bpmn-camunda7"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;D:\graalvm-ce-java17-22.3.1\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\OpenJDK\jdk-11.0.18.10-hotspot\bin;C:\Program Files\OpenJDK\jdk-8.0.362.09-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;D:\apache-maven-3.9.0\bin;D:\graalvm-ee-java17-22.3.1\bin;C:\Program Files\dotnet\;C:\Users\rezaa\scoop\shims;C:\Users\rezaa\.windows-build-tools\python27\;C:\Users\rezaa\AppData\Roaming\npm\node_modules\windows-build-tools\node_modules\.bin;C:\Users\rezaa\AppData\Roaming\npm\node_modules\node_modules\.bin;C:\Users\rezaa\AppData\Roaming\npm\node_modules\.bin;C:\Users\rezaa\AppData\Roaming\node_modules\.bin;C:\Users\rezaa\AppData\node_modules\.bin;C:\Users\rezaa\node_modules\.bin;C:\Users\node_modules\.bin;C:\node_modules\.bin;C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Users\rezaa\AppData\Local\Microsoft\WindowsApps;C:\Users\rezaa\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\rezaa\AppData\Roaming\npm;C:\Users\rezaa\AppData\Local\Microsoft\WindowsApps;E:\k6\k6-v1.2.3-windows-amd64;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.6+9-LTS-190"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="failedPayment_path" classname="com.example.checkout.CheckoutProcessTest" time="0.065">
+    <error message="IOException parsing XML document from class path resource [activiti.cfg.xml]; nested exception is java.io.FileNotFoundException: class path resource [activiti.cfg.xml] cannot be opened because it does not exist" type="org.springframework.beans.factory.BeanDefinitionStoreException"><![CDATA[org.springframework.beans.factory.BeanDefinitionStoreException: IOException parsing XML document from class path resource [activiti.cfg.xml]; nested exception is java.io.FileNotFoundException: class path resource [activiti.cfg.xml] cannot be opened because it does not exist
+	at org.springframework.beans.factory.xml.XmlBeanDefinitionReader.loadBeanDefinitions(XmlBeanDefinitionReader.java:342)
+	at org.springframework.beans.factory.xml.XmlBeanDefinitionReader.loadBeanDefinitions(XmlBeanDefinitionReader.java:310)
+	at org.camunda.bpm.engine.impl.cfg.BeansConfigurationHelper.parseProcessEngineConfiguration(BeansConfigurationHelper.java:38)
+	at org.camunda.bpm.engine.impl.cfg.BeansConfigurationHelper.parseProcessEngineConfigurationFromResource(BeansConfigurationHelper.java:53)
+	at org.camunda.bpm.engine.ProcessEngineConfiguration.createProcessEngineConfigurationFromResource(ProcessEngineConfiguration.java:444)
+	at org.camunda.bpm.engine.ProcessEngineConfiguration.createProcessEngineConfigurationFromResource(ProcessEngineConfiguration.java:440)
+	at org.camunda.bpm.engine.impl.test.TestHelper.getProcessEngine(TestHelper.java:525)
+	at org.camunda.bpm.engine.test.ProcessEngineRule.initializeProcessEngine(ProcessEngineRule.java:201)
+	at org.camunda.bpm.engine.test.ProcessEngineRule.apply(ProcessEngineRule.java:170)
+	at org.junit.runners.RuleContainer.apply(RuleContainer.java:79)
+	at org.junit.runners.BlockJUnit4ClassRunner.withRules(BlockJUnit4ClassRunner.java:412)
+	at org.junit.runners.BlockJUnit4ClassRunner.methodBlock(BlockJUnit4ClassRunner.java:321)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.io.FileNotFoundException: class path resource [activiti.cfg.xml] cannot be opened because it does not exist
+	at org.springframework.core.io.ClassPathResource.getInputStream(ClassPathResource.java:199)
+	at org.springframework.beans.factory.xml.XmlBeanDefinitionReader.loadBeanDefinitions(XmlBeanDefinitionReader.java:333)
+	... 30 more
+]]></error>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="happyPath_success" classname="com.example.checkout.CheckoutProcessTest" time="0.0">
+    <error message="IOException parsing XML document from class path resource [activiti.cfg.xml]; nested exception is java.io.FileNotFoundException: class path resource [activiti.cfg.xml] cannot be opened because it does not exist" type="org.springframework.beans.factory.BeanDefinitionStoreException"><![CDATA[org.springframework.beans.factory.BeanDefinitionStoreException: IOException parsing XML document from class path resource [activiti.cfg.xml]; nested exception is java.io.FileNotFoundException: class path resource [activiti.cfg.xml] cannot be opened because it does not exist
+	at org.springframework.beans.factory.xml.XmlBeanDefinitionReader.loadBeanDefinitions(XmlBeanDefinitionReader.java:342)
+	at org.springframework.beans.factory.xml.XmlBeanDefinitionReader.loadBeanDefinitions(XmlBeanDefinitionReader.java:310)
+	at org.camunda.bpm.engine.impl.cfg.BeansConfigurationHelper.parseProcessEngineConfiguration(BeansConfigurationHelper.java:38)
+	at org.camunda.bpm.engine.impl.cfg.BeansConfigurationHelper.parseProcessEngineConfigurationFromResource(BeansConfigurationHelper.java:53)
+	at org.camunda.bpm.engine.ProcessEngineConfiguration.createProcessEngineConfigurationFromResource(ProcessEngineConfiguration.java:444)
+	at org.camunda.bpm.engine.ProcessEngineConfiguration.createProcessEngineConfigurationFromResource(ProcessEngineConfiguration.java:440)
+	at org.camunda.bpm.engine.impl.test.TestHelper.getProcessEngine(TestHelper.java:525)
+	at org.camunda.bpm.engine.test.ProcessEngineRule.initializeProcessEngine(ProcessEngineRule.java:201)
+	at org.camunda.bpm.engine.test.ProcessEngineRule.apply(ProcessEngineRule.java:170)
+	at org.junit.runners.RuleContainer.apply(RuleContainer.java:79)
+	at org.junit.runners.BlockJUnit4ClassRunner.withRules(BlockJUnit4ClassRunner.java:412)
+	at org.junit.runners.BlockJUnit4ClassRunner.methodBlock(BlockJUnit4ClassRunner.java:321)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.io.FileNotFoundException: class path resource [activiti.cfg.xml] cannot be opened because it does not exist
+	at org.springframework.core.io.ClassPathResource.getInputStream(ClassPathResource.java:199)
+	at org.springframework.beans.factory.xml.XmlBeanDefinitionReader.loadBeanDefinitions(XmlBeanDefinitionReader.java:333)
+	... 30 more
+]]></error>
+  </testcase>
+  <testcase name="timeout_flow" classname="com.example.checkout.CheckoutProcessTest" time="0.0">
+    <error message="IOException parsing XML document from class path resource [activiti.cfg.xml]; nested exception is java.io.FileNotFoundException: class path resource [activiti.cfg.xml] cannot be opened because it does not exist" type="org.springframework.beans.factory.BeanDefinitionStoreException"><![CDATA[org.springframework.beans.factory.BeanDefinitionStoreException: IOException parsing XML document from class path resource [activiti.cfg.xml]; nested exception is java.io.FileNotFoundException: class path resource [activiti.cfg.xml] cannot be opened because it does not exist
+	at org.springframework.beans.factory.xml.XmlBeanDefinitionReader.loadBeanDefinitions(XmlBeanDefinitionReader.java:342)
+	at org.springframework.beans.factory.xml.XmlBeanDefinitionReader.loadBeanDefinitions(XmlBeanDefinitionReader.java:310)
+	at org.camunda.bpm.engine.impl.cfg.BeansConfigurationHelper.parseProcessEngineConfiguration(BeansConfigurationHelper.java:38)
+	at org.camunda.bpm.engine.impl.cfg.BeansConfigurationHelper.parseProcessEngineConfigurationFromResource(BeansConfigurationHelper.java:53)
+	at org.camunda.bpm.engine.ProcessEngineConfiguration.createProcessEngineConfigurationFromResource(ProcessEngineConfiguration.java:444)
+	at org.camunda.bpm.engine.ProcessEngineConfiguration.createProcessEngineConfigurationFromResource(ProcessEngineConfiguration.java:440)
+	at org.camunda.bpm.engine.impl.test.TestHelper.getProcessEngine(TestHelper.java:525)
+	at org.camunda.bpm.engine.test.ProcessEngineRule.initializeProcessEngine(ProcessEngineRule.java:201)
+	at org.camunda.bpm.engine.test.ProcessEngineRule.apply(ProcessEngineRule.java:170)
+	at org.junit.runners.RuleContainer.apply(RuleContainer.java:79)
+	at org.junit.runners.BlockJUnit4ClassRunner.withRules(BlockJUnit4ClassRunner.java:412)
+	at org.junit.runners.BlockJUnit4ClassRunner.methodBlock(BlockJUnit4ClassRunner.java:321)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.io.FileNotFoundException: class path resource [activiti.cfg.xml] cannot be opened because it does not exist
+	at org.springframework.core.io.ClassPathResource.getInputStream(ClassPathResource.java:199)
+	at org.springframework.beans.factory.xml.XmlBeanDefinitionReader.loadBeanDefinitions(XmlBeanDefinitionReader.java:333)
+	... 30 more
+]]></error>
+  </testcase>
+</testsuite>
